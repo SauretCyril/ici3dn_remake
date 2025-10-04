@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesurer – Ici3Dn</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="index.html#solution">Solution</a></li>
+                    <li><a href="index.html#features">Fonctionnalités</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero for Mesurer -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Mesurer avec précision</h1>
+                <p class="hero-text">Géolocalisez des points, des lignes et des composants n’importe où sur Terre pour des analyses fiables.</p>
+            </div>
+        </section>
+
+        <!-- Detail Section -->
+        <section class="section feature-detail">
+            <div class="container">
+                <h2>Mesurer</h2>
+                <p>
+                    Ici3Dn est conçu pour les bureaux d’études de génie civil, mécanique et environnemental. La solution
+                    permet de géolocaliser précisément des points, des lignes et des composants dans vos modèles 3D. Les
+                    mesures peuvent provenir de différentes sources : modélisation par les projeteurs, création directe
+                    par l’utilisateur, importation depuis des fichiers de données géospatiales (ArcGIS ou QGIS), calculs
+                    indépendants ou encore calculs en temps réel. Grâce à l’intégration d’Unreal Engine, les mesures sont
+                    réalisées dans des environnements réalistes, offrant un aperçu fidèle des projets en cours.
+                </p>
+                <ul class="list">
+                    <li>Utilisez des modèles 3D existants dessinés par vos projeteurs.</li>
+                    <li>Créez et gérez vos propres mesures directement dans l’application.</li>
+                    <li>Importez des mesures depuis des fichiers géospatiaux (ArcGIS, QGIS).</li>
+                    <li>Intégrez des calculs indépendants dans vos modèles.</li>
+                    <li>Profitez de mesures calculées en temps réel lors des simulations.</li>
+                </ul>
+                <div class="feature-image-grid">
+                    <img src="https://source.unsplash.com/800x450/?measurement,blueprint,3d" alt="Plan de mesure 3D" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    <img src="https://source.unsplash.com/800x450/?geospatial,analysis,3d" alt="Analyse géospatiale" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section feature-video">
+            <div class="container">
+                <h2>Vidéo : Pas d’étude sans mesures !</h2>
+                <p>
+                    Découvrez comment Ici3Dn facilite la prise de mesures au sein de vos maquettes 3D à travers cette
+                    démonstration vidéo.
+                </p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/LIhBsRXoDRY" title="Mesurer avec Ici3Dn" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

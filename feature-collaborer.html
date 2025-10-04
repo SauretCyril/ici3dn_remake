@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborer – Ici3Dn</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="index.html#solution">Solution</a></li>
+                    <li><a href="index.html#features">Fonctionnalités</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero for Collaborer -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Collaborer et intégrer des modules</h1>
+                <p class="hero-text">Importez des modules spécialisés et construisez une solution sur mesure.</p>
+            </div>
+        </section>
+
+        <!-- Detail Section -->
+        <section class="section feature-detail">
+            <div class="container">
+                <h2>Collaborer</h2>
+                <p>
+                    Ici3Dn a été conçu pour être ouvert et extensible. Afin d’intégrer des données géospatiales et des
+                    fonctionnalités spécifiques, des modules tiers ont été développés pour compléter les capacités de
+                    l’applicatif. Cette architecture modulaire facilite l’intégration de logiciels spécialisés (BIM,
+                    calculs, SIG, etc.) et anticipe les besoins futurs des utilisateurs. L’intégration se fait dans le
+                    respect des licences et des conditions d’utilisation des outils de l’écosystème Epic, garantissant une
+                    solution pérenne et conforme.
+                </p>
+                <ul class="list">
+                    <li>Intégrez des données géospatiales via des modules tiers dédiés.</li>
+                    <li>Ajoutez des extensions spécialisées (BIM, calculs, SIG) selon vos besoins.</li>
+                    <li>Anticipez l’évolution de votre métier grâce à une architecture extensible.</li>
+                    <li>Respectez les licences des logiciels tiers en toute transparence.</li>
+                    <li>Personnalisez votre application en combinant plusieurs modules complémentaires.</li>
+                </ul>
+                <div class="feature-image-grid">
+                    <img src="https://source.unsplash.com/800x450/?teamwork,collaboration,technology" alt="Travail en équipe" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    <img src="https://source.unsplash.com/800x450/?software,module,integration" alt="Intégration logicielle" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section feature-video">
+            <div class="container">
+                <h2>Vidéo : Collaboration et modules</h2>
+                <p>
+                    Cette vidéo illustre comment Ici3Dn permet d’intégrer des modules tiers et de gérer une interface
+                    personnalisée.
+                </p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/pLERN065r68" title="Collaborer avec Ici3Dn" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

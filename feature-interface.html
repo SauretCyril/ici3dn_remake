@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L’interface – Ici3Dn</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="index.html#solution">Solution</a></li>
+                    <li><a href="index.html#features">Fonctionnalités</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero for Interface -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">L’interface applicative</h1>
+                <p class="hero-text">Une interface sobre, paramétrable et conçue pour évoluer avec vos besoins.</p>
+            </div>
+        </section>
+
+        <!-- Detail Section -->
+        <section class="section feature-detail">
+            <div class="container">
+                <h2>L’interface</h2>
+                <p>
+                    L’interface graphique d’Ici3Dn est simple et épurée afin de mettre l’accent sur vos contenus. Elle est
+                    entièrement paramétrable : vous pouvez créer des écrans utilisateurs personnalisés rapidement tout en
+                    manipulant une grande quantité de données. L’architecture a été pensée pour accueillir des modules
+                    fonctionnels, chacun défini par un périmètre précis. Ces modules peuvent interagir entre eux,
+                    évoluer et remplacer les briques existantes. Le résultat : une interface construite sur plus de
+                    quinze ans de savoir‑faire en ERP qui s’adapte à vos projets et à votre secteur d’activité.
+                </p>
+                <ul class="list">
+                    <li>Interface sobre et épurée pour mettre en valeur vos données.</li>
+                    <li>Paramétrage complet pour créer des écrans sur mesure.</li>
+                    <li>Architecture modulaire avec des modules interchangeables.</li>
+                    <li>Interaction fluide entre les modules et l’interface utilisateur.</li>
+                    <li>Savoir‑faire ERP éprouvé pour une solution robuste et évolutive.</li>
+                </ul>
+                <div class="feature-image-grid">
+                    <img src="https://source.unsplash.com/800x450/?user-interface,app" alt="Interface utilisateur" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    <img src="https://source.unsplash.com/800x450/?erp,software" alt="Système ERP" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section feature-video">
+            <div class="container">
+                <h2>Vidéo : L’interface utilisateur</h2>
+                <p>
+                    Plongez dans l’interface d’Ici3Dn et découvrez comment elle est conçue pour simplifier la création
+                    d’applications 3D.
+                </p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/pLERN065r68" title="Interface Ici3Dn" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

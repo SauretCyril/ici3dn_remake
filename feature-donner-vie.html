@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donner vie – Ici3Dn</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="index.html#solution">Solution</a></li>
+                    <li><a href="index.html#features">Fonctionnalités</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero for Donner vie -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Donner vie à votre environnement 3D</h1>
+                <p class="hero-text">Ajoutez du dynamisme et de l’immersion grâce aux calques, aux simulations et à la réalité virtuelle.</p>
+            </div>
+        </section>
+
+        <!-- Detail Section -->
+        <section class="section feature-detail">
+            <div class="container">
+                <h2>Donner vie</h2>
+                <p>
+                    Étudier et présenter vos données de manière statique ne suffit plus. Ici3Dn vous permet d’ajouter du
+                    dynamisme et de la profondeur à vos scènes grâce à un noyau robuste qui gère les calques, les
+                    simulations et les interactions en temps réel. Les modules fonctionnels sont interchangeables et
+                    communiquent entre eux, tandis que l’interface utilisateur paramétrable vous offre un contrôle précis
+                    sur l’affichage. L’immersion en réalité virtuelle est également au cœur de la solution, pour une
+                    expérience à la fois interactive et captivante.
+                </p>
+                <ul class="list">
+                    <li>Gérez des calques et des simulations pour créer des scènes dynamiques.</li>
+                    <li>Profitez d’une immersion en réalité virtuelle pour visualiser vos données.</li>
+                    <li>Bénéficiez de modules fonctionnels remplaçables et évolutifs.</li>
+                    <li>Assurez une communication fiable entre les modules et l’interface.</li>
+                    <li>Créez une solution ergonomique, rapide à mettre en œuvre et adaptable.</li>
+                </ul>
+                <div class="feature-image-grid">
+                    <img src="https://source.unsplash.com/800x450/?animation,3d" alt="Animation 3D" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    <img src="https://source.unsplash.com/800x450/?virtual-reality,simulation" alt="Simulation en réalité virtuelle" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section feature-video">
+            <div class="container">
+                <h2>Vidéo : Donner vie à votre environnement</h2>
+                <p>
+                    Explorez comment Ici3Dn insuffle du dynamisme à vos projets à travers cette vidéo.
+                </p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <!-- Le code video de "Donner vie" peut être ajusté si besoin -->
+                        <iframe src="https://www.youtube.com/embed/OFauNK6G6eI" title="Donner vie avec Ici3Dn" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

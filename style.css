@@ -1,0 +1,425 @@
+/*
+ * Feuille de style pour la refonte du site Ici3Dn.
+ * Utilise des couleurs modernes et une typographie claire pour un rendu professionnel.
+ */
+
+/* Variables de couleurs */
+:root {
+    --color-primary: #375be0;
+    --color-secondary: #f5f6fa;
+    --color-accent: #f7941d;
+    --color-dark: #222;
+    --color-light: #fff;
+    --color-text: #333;
+    --color-muted: #666;
+    --border-radius: 6px;
+    --max-width: 1100px;
+}
+
+/* Réinitialisation de base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-text);
+    line-height: 1.6;
+    background-color: var(--color-light);
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Header & Navigation */
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: var(--color-light);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 999;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--color-primary);
+}
+.logo-icon {
+    margin-right: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-list a {
+    color: var(--color-text);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+    color: var(--color-primary);
+}
+
+/* Mobile navigation */
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-toggle .hamburger,
+.nav-toggle .hamburger::before,
+.nav-toggle .hamburger::after {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background-color: var(--color-dark);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+.nav-toggle .hamburger::before,
+.nav-toggle .hamburger::after {
+    content: '';
+    position: absolute;
+    left: 0;
+}
+.nav-toggle .hamburger::before {
+    top: -7px;
+}
+.nav-toggle .hamburger::after {
+    top: 7px;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, #4f67e2 100%);
+    color: var(--color-light);
+    padding: 5rem 0 6rem;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-title span {
+    color: var(--color-accent);
+}
+
+.hero-text {
+    max-width: 720px;
+    margin: 0 auto 2rem;
+    font-size: 1.125rem;
+    color: #e1e5f2;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-light);
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #e67e00;
+}
+
+/* Section generic styling */
+.section {
+    padding: 4rem 0;
+}
+
+.section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary);
+    text-align: center;
+}
+
+/* Solution overview */
+.solution-overview {
+    background-color: var(--color-secondary);
+}
+
+.solution-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.solution-text p {
+    color: var(--color-muted);
+    line-height: 1.7;
+}
+
+.solution-image img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Features */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.feature-item {
+    /*
+     * Chaque carte de fonctionnalité est maintenant un lien cliquable qui
+     * renvoie vers une page détaillée. Pour cela, on affiche le contenu en
+     * colonne, on supprime la décoration des liens et on veille à ce que la
+     * carte prenne toute la largeur disponible. L'image illustrant la
+     * fonctionnalité apparaît en haut du bloc et le contenu textuel en bas.
+     */
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-light);
+    padding: 0;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Image en haut de chaque carte de fonctionnalité */
+.feature-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+    display: block;
+}
+
+/* Contenu textuel de la fonctionnalité */
+.feature-content {
+    flex: 1;
+    padding: 1.5rem;
+    text-align: center;
+}
+.feature-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    color: var(--color-accent);
+    margin-bottom: 0.75rem;
+}
+
+.feature-item h3 {
+    margin-bottom: 0.5rem;
+    color: var(--color-primary);
+}
+
+.feature-item p {
+    color: var(--color-muted);
+    font-size: 0.95rem;
+}
+
+/* Lists */
+.list {
+    margin-top: 1rem;
+    margin-left: 1.5rem;
+    color: var(--color-muted);
+}
+.list li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-left: 1.2rem;
+}
+.list li::before {
+    content: '\f111';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    color: var(--color-accent);
+    position: absolute;
+    left: 0;
+    top: 0.2rem;
+    font-size: 0.5rem;
+}
+
+/* About section */
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-text p {
+    margin-bottom: 1rem;
+    color: var(--color-muted);
+}
+
+/* Contact */
+.contact {
+    background-color: var(--color-secondary);
+    text-align: center;
+}
+
+.contact-info p {
+    margin: 0.25rem 0;
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.contact-info i {
+    margin-right: 0.5rem;
+    color: var(--color-accent);
+}
+
+.social-links {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Icônes sociales avec cercles colorés */
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+/* Les icônes à l'intérieur des liens héritent de la couleur */
+.social-links a i {
+    color: inherit;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.social-links a:hover {
+    background-color: var(--color-accent);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Videos section */
+.videos p {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    color: var(--color-muted);
+    text-align: center;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.video-item iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Mise en page des galeries d’images pour les pages de détail */
+.feature-image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+.feature-image-grid img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .nav-list {
+        position: fixed;
+        top: 56px;
+        right: 0;
+        width: 200px;
+        flex-direction: column;
+        background-color: var(--color-light);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        padding: 1rem;
+        gap: 1rem;
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+        z-index: 998;
+    }
+    .nav-list.open {
+        transform: translateX(0);
+    }
+    .nav-toggle {
+        display: block;
+    }
+    .solution-grid,
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+}

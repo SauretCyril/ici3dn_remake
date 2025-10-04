@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les données – Ici3Dn</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="index.html#solution">Solution</a></li>
+                    <li><a href="index.html#features">Fonctionnalités</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero for Les données -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Les données 3D</h1>
+                <p class="hero-text">Intégrez, importez et gérez vos modèles sans modifier vos fichiers originaux.</p>
+            </div>
+        </section>
+
+        <!-- Detail Section -->
+        <section class="section feature-detail">
+            <div class="container">
+                <h2>Les données</h2>
+                <p>
+                    Ici3Dn vise à prendre en charge l’ensemble des formats standards en constante évolution. Que vos
+                    modèles proviennent d’un logiciel de CAO, d’un nuage de points ou d’une maquette BIM, l’application
+                    vous permet de les intégrer, de les importer dynamiquement en local ou de les traiter dans un cloud
+                    sécurisé. Il est même possible de mettre en place un pipeline pour des flux en temps réel avec
+                    Datasmith. Un principe essentiel guide cette gestion : ne jamais modifier les modèles originaux afin
+                    de préserver un flux de travail efficace et fiable.
+                </p>
+                <ul class="list">
+                    <li>Intégrez vos modèles directement dans l’applicatif.</li>
+                    <li>Importez des modèles de manière dynamique depuis votre poste local.</li>
+                    <li>Traitez vos données dans le cloud sécurisé (Cesium).</li>
+                    <li>Configurez un pipeline temps réel grâce à Datasmith.</li>
+                    <li>Conservez vos fichiers originaux intactes pour une meilleure traçabilité.</li>
+                </ul>
+                <div class="feature-image-grid">
+                    <img src="https://source.unsplash.com/800x450/?data,network,3d" alt="Données et réseau" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    <img src="https://source.unsplash.com/800x450/?cloud,database,3d" alt="Données dans le cloud" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section feature-video">
+            <div class="container">
+                <h2>Vidéo : Les données 3D</h2>
+                <p>
+                    Cette vidéo présente la façon dont Ici3Dn gère l’importation, l’intégration et le traitement des
+                    données 3D à travers différents canaux.
+                </p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/IDB-fSoIqJo" title="Les données 3D avec Ici3Dn" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ici3Dn – Solution de développement 3D</title>
+    <!-- Import Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#solution">Solution</a></li>
+                    <li><a href="#features">Fonctionnalités</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">La solution <span>Ici3Dn</span></h1>
+                <p class="hero-text">
+                    Ici3Dn est un outil de développement d’application 3D qui transforme votre manière
+                    d’étudier ou de présenter des données. Alliez puissance, flexibilité et immersion
+                    pour créer des applications sur mesure.
+                </p>
+                <a href="#contact" class="btn btn-primary">Demander une démonstration</a>
+            </div>
+        </section>
+
+        <!-- Solution Overview -->
+        <section id="solution" class="section solution-overview">
+            <div class="container">
+                <div class="solution-grid">
+                    <div class="solution-text">
+                        <h2>Une interface applicative intelligente</h2>
+                        <p>
+                            L’interface graphique d’Ici3Dn est simple et épurée. Elle est
+                            entièrement paramétrable afin de concevoir rapidement des écrans
+                            utilisateurs personnalisés tout en manipulant une grande quantité de
+                            données. L’architecture modulaire permet d’intégrer et de mettre à jour
+                            des modules fonctionnels facilement, offrant une solution évolutive
+                            construite sur plus de 15 ans d’expertise ERP.
+                        </p>
+                    </div>
+                    <div class="solution-image">
+                        <!-- Image illustrant l'interface applicative. Cette image provient d'Unsplash via l'API Source pour garantir un visuel libre de droits. -->
+                        <img src="https://source.unsplash.com/800x500/?3d,technology" alt="Illustration d'une interface 3D" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section features">
+            <div class="container">
+                <h2>Fonctionnalités clés</h2>
+                <div class="features-grid">
+                    <!-- Mesurer -->
+                    <a class="feature-item" href="feature-mesurer.html">
+                        <img src="https://source.unsplash.com/600x350/?measurement,blueprint" alt="Mesurer" class="feature-image" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                        <div class="feature-content">
+                            <div class="feature-icon"><i class="fa-solid fa-ruler-horizontal"></i></div>
+                            <h3>Mesurer</h3>
+                            <p>Des outils de mesure précis intégrés pour vos modèles 3D afin de
+                                analyser et valider vos projets avec précision.</p>
+                        </div>
+                    </a>
+                    <!-- Collaborer -->
+                    <a class="feature-item" href="feature-collaborer.html">
+                        <img src="https://source.unsplash.com/600x350/?teamwork,collaboration,technology" alt="Collaborer" class="feature-image" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                        <div class="feature-content">
+                            <div class="feature-icon"><i class="fa-solid fa-people-group"></i></div>
+                            <h3>Collaborer</h3>
+                            <p>Importez des données de divers logiciels et modules tiers. Ici3Dn est
+                                conçu pour accueillir facilement des extensions spécialisées.</p>
+                        </div>
+                    </a>
+                    <!-- Se déplacer -->
+                    <a class="feature-item" href="feature-se-deplacer.html">
+                        <img src="https://source.unsplash.com/600x350/?virtual-reality,movement" alt="Se déplacer" class="feature-image" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                        <div class="feature-content">
+                            <div class="feature-icon"><i class="fa-solid fa-person-walking"></i></div>
+                            <h3>Se déplacer</h3>
+                            <p>Changez facilement de modes de déplacement : marche, vol,
+                                téléportation ou visite guidée via des outils tiers tels que Cesium
+                                for Unreal et Argis for Unreal.</p>
+                        </div>
+                    </a>
+                    <!-- Les données -->
+                    <a class="feature-item" href="feature-les-donnees.html">
+                        <img src="https://source.unsplash.com/600x350/?data,network" alt="Les données" class="feature-image" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                        <div class="feature-content">
+                            <div class="feature-icon"><i class="fa-solid fa-database"></i></div>
+                            <h3>Les données</h3>
+                            <p>Intégrez et gérez vos modèles depuis des fichiers locaux, le cloud ou un
+                                pipeline temps réel sans altérer les données existantes.</p>
+                        </div>
+                    </a>
+                    <!-- L'interface -->
+                    <a class="feature-item" href="feature-interface.html">
+                        <img src="https://source.unsplash.com/600x350/?user-interface,app" alt="L'interface" class="feature-image" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                        <div class="feature-content">
+                            <div class="feature-icon"><i class="fa-solid fa-tablet-screen-button"></i></div>
+                            <h3>L'interface</h3>
+                            <p>Une interface sobre et ergonomique qui vous permet de configurer
+                                facilement votre application et de remplacer les briques fonctionnelles à
+                                volonté.</p>
+                        </div>
+                    </a>
+                    <!-- Donner vie -->
+                    <a class="feature-item" href="feature-donner-vie.html">
+                        <img src="https://source.unsplash.com/600x350/?animation,3d" alt="Donner vie" class="feature-image" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                        <div class="feature-content">
+                            <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+                            <h3>Donner vie</h3>
+                            <p>Ajoutez de la dynamique à vos scènes avec des calques, des simulations,
+                                un contrôle précis et des expériences immersives en réalité virtuelle.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Videos Section -->
+        <section id="videos" class="section videos">
+            <div class="container">
+                <h2>Vidéos de présentation</h2>
+                <p>Découvrez Ici3Dn en action : cette sélection de vidéos présente
+                    l’interface utilisateur, la gestion des données 3D et les
+                    différentes façons de se déplacer dans l’environnement.</p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/pLERN065r68" title="Présentation Ici3Dn : Interface utilisateur" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/IDB-fSoIqJo" title="Présentation Ici3Dn : Les données 3D" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/ZoD3FB9HXJI" title="Présentation Ici3Dn : Se déplacer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integration Section -->
+        <section class="section integration">
+            <div class="container">
+                <h2>Intégrer vos données 3D</h2>
+                <p>
+                    Ici3Dn vise à traiter l’ensemble des formats standards en perpétuelle
+                    évolution. Vous pouvez :
+                </p>
+                <ul class="list">
+                    <li>Intégrer vos modèles dans l’application.</li>
+                    <li>Importer des modèles dynamiquement en local.</li>
+                    <li>Traiter vos modèles dans un cloud sécurisé (Cesium).</li>
+                    <li>Mettre en place un pipeline pour du temps réel avec Datasmith.</li>
+                    <li>Conserver vos modèles d’origine pour maintenir un flux de travail efficace.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Mobility Section -->
+        <section class="section mobility">
+            <div class="container">
+                <h2>Des modes de déplacement immersifs</h2>
+                <p>
+                    Adaptez votre façon d’interagir avec l’environnement selon vos besoins.
+                    Choisissez entre la marche immersive, les déplacements libres, ou des
+                    voyages rapides vers des points géolocalisés grâce à l’intégration de
+                    programmes tiers.
+                </p>
+            </div>
+        </section>
+
+        <!-- Bring to Life Section -->
+        <section class="section bring-to-life">
+            <div class="container">
+                <h2>Donner vie à vos environnements</h2>
+                <p>
+                    Étudiez et présentez vos données de manière dynamique grâce à un noyau
+                    robuste : modules fonctionnels interchangeables, communication entre les
+                    composants et une interface paramétrable pour une solution rapide,
+                    fiable et évolutive.
+                </p>
+            </div>
+        </section>
+
+        <!-- Measurements Section -->
+        <section class="section measurements">
+            <div class="container">
+                <h2>Pas d'étude sans mesures !</h2>
+                <p>
+                    Destinée aux bureaux d’études de génie civil, mécanique ou environnemental,
+                    Ici3Dn permet de géolocaliser et de mesurer des points, lignes et
+                    composants de vos modèles 3D : depuis des fichiers géospatiaux, des
+                    calculs indépendants ou en temps réel. Une nouvelle génération
+                    d’applications professionnelles pour intégrer vos données d’étude dans
+                    des environnements de plus en plus réalistes.
+                </p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="profile_placeholder.png" alt="Cyril Sauret" />
+                </div>
+                <div class="about-text">
+                    <h2>Qui suis‑je ?</h2>
+                    <p>
+                        Je m’appelle Cyril Sauret et je cumule plus de 15 ans d’expérience en
+                        tant que chef de projet, analyste et développeur. Ma passion pour le
+                        code a débuté par la création d’un jeu 3D sur Amstrad CPC464 et s’est
+                        prolongée par un premier programme de comptabilité lors de mon DUT.
+                    </p>
+                    <p>
+                        La crise sanitaire du Covid‑19 a été le déclencheur de la conception
+                        d’Ici3Dn : une solution novatrice mariant un ERP et les technologies
+                        3D BIM ainsi que la gestion de données géospatiales pour constituer un
+                        SIG complet. Aujourd’hui, je mets mes compétences au service de vos
+                        projets pour transformer vos idées en applications performantes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container contact-container">
+                <h2>Contact</h2>
+                <p>Envie d’en savoir plus ou de collaborer ? N’hésitez pas à me contacter.</p>
+                <div class="contact-info">
+                    <p><i class="fa-solid fa-envelope"></i> sauretcyril@outlook.fr</p>
+                    <p><i class="fa-solid fa-phone"></i> 07&nbsp;86&nbsp;09&nbsp;87&nbsp;81</p>
+                </div>
+                <div class="social-links">
+                    <!-- Utilisation d'initiales pour représenter les réseaux sociaux -->
+                    <a href="https://www.facebook.com" target="_blank" aria-label="Facebook" title="Facebook">F</a>
+                    <a href="https://www.youtube.com" target="_blank" aria-label="YouTube" title="YouTube">Y</a>
+                    <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn" title="LinkedIn">L</a>
+                    <a href="https://www.instagram.com" target="_blank" aria-label="Instagram" title="Instagram">I</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

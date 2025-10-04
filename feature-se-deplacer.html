@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se déplacer – Ici3Dn</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-yc1JjZyPsw63EIWhEWy+bSFz8Pv9SOVeSzZLduJmsU8rztNpXUvlhIxJuH3O/2d6doazTOJHB2yy6mR+5z6Lrg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-cube"></i></span>
+                <span class="logo-text">Ici3Dn</span>
+            </div>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="index.html#solution">Solution</a></li>
+                    <li><a href="index.html#features">Fonctionnalités</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Ouvrir la navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero for Se déplacer -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Se déplacer dans l’environnement 3D</h1>
+                <p class="hero-text">Choisissez parmi plusieurs modes de déplacement pour une immersion totale.</p>
+            </div>
+        </section>
+
+        <!-- Detail Section -->
+        <section class="section feature-detail">
+            <div class="container">
+                <h2>Se déplacer</h2>
+                <p>
+                    Pour rendre vos présentations et explorations plus immersives, Ici3Dn propose différents modes de
+                    déplacement. Le mode « marcher » permet de simuler la marche d’une personne grâce à un mannequin
+                    virtuel, offrant un degré de liberté réaliste. Vous pouvez également voyager rapidement vers des
+                    lieux géolocalisés avec l’intégration de Cesium for Unreal, ou explorer des environnements à l’aide
+                    de programmes tiers comme Argis for Unreal. L’objectif : vous affranchir des limitations
+                    traditionnelles et adapter votre mode de navigation aux besoins de chaque projet.
+                </p>
+                <ul class="list">
+                    <li>Marche immersive avec un avatar pour parcourir votre scène à hauteur d’homme.</li>
+                    <li>Déplacement libre et vol stationnaire pour observer les modèles sous tous les angles.</li>
+                    <li>Téléportation vers des points géolocalisés grâce à Cesium for Unreal.</li>
+                    <li>Intégration d’Argis for Unreal pour des modes supplémentaires et des outils géospatiaux.</li>
+                    <li>Personnalisez le mode de déplacement selon le type de présentation ou d’étude.</li>
+                </ul>
+                <div class="feature-image-grid">
+                    <img src="https://source.unsplash.com/800x450/?virtual-reality,movement" alt="Réalité virtuelle et mouvement" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                    <img src="https://source.unsplash.com/800x450/?travel,immersion,3d" alt="Exploration immersive" onerror="this.onerror=null;this.src='placeholder_light_gray_block.png'" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section feature-video">
+            <div class="container">
+                <h2>Vidéo : Se déplacer et naviguer</h2>
+                <p>
+                    Cette vidéo montre les différents modes de déplacement possibles dans Ici3Dn, allant de la marche
+                    immersive au voyage vers des lieux géolocalisés.
+                </p>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <iframe src="https://www.youtube.com/embed/ZoD3FB9HXJI" title="Se déplacer avec Ici3Dn" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> Ici3Dn. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
